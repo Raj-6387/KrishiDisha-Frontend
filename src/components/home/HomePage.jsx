@@ -8,7 +8,7 @@ import { useState, useEffect, useRef } from "react";
 import { HashLoader } from "react-spinners";
 import Container from "@mui/material/Container";
 import WeatherCard from "../weather/WeatherCard.jsx";
-import CropCalendar from "../calendar/cropCalendar.jsx";
+import cropCalendar from "../calendar/cropCalendar.jsx";
 import Chatbot from "../chatbot/Chatbot.jsx";
 import Footer from "../footer/Footer.jsx";
 import MandiFilter from "../cropprice/FilterPrice.jsx";

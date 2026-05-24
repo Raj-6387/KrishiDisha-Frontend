@@ -22,7 +22,7 @@ const Chatbot = () => {
     if (!token) return;
 
     try {
-      const res = await fetch("http://localhost:5000/api/history/chat/threads", {
+      const res = await fetch(`${import.meta.env.VITE_CHATBOT_API}/api/history/chat/threads`, {
         headers: { Authorization: `Bearer ${token}` }
       });
       const data = await res.json();
@@ -47,7 +47,7 @@ const Chatbot = () => {
     const token = localStorage.getItem("token");
 
     try {
-      const res = await fetch(`http://localhost:5000/api/history/chat/messages/${threadId}`, {
+      const res = await fetch(`${import.meta.env.VITE_CHATBOT_API}/api/history/chat/messages/${threadId}`, {
         headers: { Authorization: `Bearer ${token}` }
       });
       const data = await res.json();
@@ -74,7 +74,7 @@ const Chatbot = () => {
     const token = localStorage.getItem("token");
 
     try {
-      const res = await fetch(`http://localhost:5000/api/history/chat/threads/${threadId}`, {
+      const res = await fetch(`${import.meta.env.VITE_CHATBOT_API}/api/history/chat/threads/${threadId}`, {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",
@@ -171,7 +171,7 @@ const Chatbot = () => {
         headers["Authorization"] = `Bearer ${token}`;
       }
 
-      const res = await fetch("http://localhost:5000/chat", {
+      const res = await fetch(`${import.meta.env.VITE_CHATBOT_API}/chat`, {
         method: "POST",
         headers,
         body: JSON.stringify({ 

@@ -312,7 +312,7 @@ function HomePage({ children }) {
 
       {/* ───── CROP CALENDAR ───── */}
       <section className="reveal-section" ref={calendarRef}>
-        <CropCalendar />
+        <cropCalendar />
       </section>
 
        <div className="footer-divider"></div>

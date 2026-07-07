@@ -64,21 +64,21 @@ const ContactSection = () => {
               <div className="detail-icon"><FontAwesomeIcon icon={faLocationCrosshairs} /></div>
               <div>
                 <p className="detail-label">Location</p>
-                <p className="detail-value">Sultanpur, Uttar Pradesh, India</p>
+                <p className="detail-value">Gorakhpur, Uttar Pradesh, India</p>
               </div>
             </div>
             <div className="detail-item">
               <div className="detail-icon"><FontAwesomeIcon icon={faEnvelope} /></div>
               <div>
                 <p className="detail-label">Email</p>
-                <p className="detail-value">manojyadav9027@gmail.com</p>
+                <p className="detail-value">rajkumark010k@gmail.com</p>
               </div>
             </div>
             <div className="detail-item">
               <div className="detail-icon"><FontAwesomeIcon icon={faPhone} / ></div>
               <div>
                 <p className="detail-label">Phone</p>
-                <p className="detail-value">+91 9627587187</p>
+                <p className="detail-value">+91 6387580552</p>
               </div>
             </div>
           </div>

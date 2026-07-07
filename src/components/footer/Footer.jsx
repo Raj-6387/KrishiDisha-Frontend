@@ -97,10 +97,9 @@ const Footer = () => {
                         <p className="brand-subtitle">AI-powered farming assistant</p>
                         <p className="brand-description">Empowering farmers with intelligent crop and fertilizer recommendations using cutting-edge machine learning technology.</p>
                         <div className="social-icons">
-                            <a href="https://www.linkedin.com/in/manoj-yadav9627/" className="social-link" title="LinkedIn">in</a>
-                            <a href="https://github.com/Manojyadav72" className="social-link" title="GitHub"><FontAwesomeIcon icon={faGithub} /></a>
-                            <a href="https://x.com/home" className="social-link" title="Twitter">𝕏</a>
-                            <a href="https://www.facebook.com/" className="social-link" title="Facebook">f</a>
+                            <a href="https://www.linkedin.com/in/rajcode4" className="social-link" title="LinkedIn">in</a>
+                            <a href="https://github.com/Raj-6387" className="social-link" title="GitHub"><FontAwesomeIcon icon={faGithub} /></a>
+                  
                         </div>
                     </div>
 
@@ -135,21 +134,21 @@ const Footer = () => {
                             <span className="contact-icon"><FontAwesomeIcon icon={faLocationCrosshairs} /></span>
                             <div>
                                 <p className="contact-label">Location</p>
-                                <p>Sultanpur, Uttar Pradesh, India</p>
+                                <p>Gorakhpur, Uttar Pradesh, India</p>
                             </div>
                         </div>
                         <div className="contact-item">
                             <span className="contact-icon"><FontAwesomeIcon icon={faEnvelope} /></span>
                             <div>
                                 <p className="contact-label">Email</p>
-                                <a href="mailto:manojyadav9027@gmail.com">manojyadav9027@gmail.com</a>
+                                <a href="mailto:rajkumark010k@gmail.com">rajkumark010k@gmail.com</a>
                             </div>
                         </div>
                         <div className="contact-item">
                             <span className="contact-icon"><FontAwesomeIcon icon={faPhone} /></span>
                             <div>
                                 <p className="contact-label">Phone</p>
-                                <p>+91 9876543210</p>
+                                <p>+91 6387580552</p>
                             </div>
                         </div>
                     </div>
